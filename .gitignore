@@ -1,0 +1,28 @@
+# SQL Server database files
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# Temp files
+*.tmp
+*.log
+~$*
+
+# Credentials & secrets
+*config*.json
+*secrets*
+*.key
+*.cer
+*.pfx
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
